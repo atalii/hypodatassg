@@ -30,7 +30,7 @@
             inherit pname version src;
 
             buildPhase = ''
-              hypodata-ssg $src/ -d $out
+              hypodata-ssg $src/ $out
             '';
 
             buildInputs = [ hypodatassg ];
