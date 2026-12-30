@@ -2,7 +2,7 @@ module Web.Hypodata.Read (readSite) where
 
 import Control.Applicative (Alternative (empty), (<|>))
 import Data.Foldable (foldlM)
-import qualified Data.Text.IO as TIO
+import qualified Data.Text.IO.Utf8 as TIO
 import System.Directory (listDirectory)
 import System.FilePath (takeFileName)
 import Web.Hypodata.Parsing (ingestIndex, ingestPage)
