@@ -1,0 +1,30 @@
+main {
+    max-width: 8.5in;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: sans-serif;
+}
+
+main > * {
+    border-left: 1px solid #aaa;
+    padding-left: 8px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+div.meta {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: 8px;
+}
+
+div.title {
+    font-size: 1.2em;
+    font-weight: 600;
+}
