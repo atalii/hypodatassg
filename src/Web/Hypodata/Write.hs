@@ -9,7 +9,7 @@ import Data.FileEmbed (embedStringFile, makeRelativeToProject)
 import Data.String (IsString (fromString))
 import Data.Text (Text, append, pack, replace, toLower, unpack)
 import qualified Data.Text as T
-import qualified Data.Text.IO as TIO
+import qualified Data.Text.IO.Utf8 as TIO
 import Data.Text.Lazy (toStrict)
 import Language.Haskell.TH.Syntax (addDependentFile)
 import System.Directory (createDirectory, doesDirectoryExist)
